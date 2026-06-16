@@ -7,6 +7,10 @@ $telefono = $_POST["telefono"];
 $direccion = $_POST["direccion"];
 $edad = $_POST["edad"];
 
+if (empty($nombre) || empty($correo)) {
+    die("Campos obligatorios vacíos");
+}
+
 $sql = "INSERT INTO clientes(nombre, correo, telefono, direccion, edad)
 VALUES ('$nombre', '$correo', '$telefono', '$direccion', '$edad')";
 
