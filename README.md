@@ -1,4 +1,4 @@
-# ISW306 Proyecto Integrador - Sistema de Ventas
+# ISW306 Proyecto Integrador Grupo2 - Sistema de Ventas
 
 ## Descripción
 
